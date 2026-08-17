@@ -1,0 +1,15 @@
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\CSharp-Snippets-Practice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\CSharp-Snippets-Practice.AssemblyInfoInputs.cache
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\CSharp-Snippets-Practice.AssemblyInfo.cs
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\CSharp-Snippets-Practice.csproj.CoreCompileInputs.cache
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\CSharp-Snippets-Practice.sourcelink.json
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\bin\Debug\net10.0\CSharp-Snippets-Practice.exe
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\bin\Debug\net10.0\CSharp-Snippets-Practice.deps.json
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\bin\Debug\net10.0\CSharp-Snippets-Practice.runtimeconfig.json
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\bin\Debug\net10.0\CSharp-Snippets-Practice.dll
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\bin\Debug\net10.0\CSharp-Snippets-Practice.pdb
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\CSharp-Snippets-Practice.dll
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\refint\CSharp-Snippets-Practice.dll
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\CSharp-Snippets-Practice.pdb
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\CSharp-Snippets-Practice.genruntimeconfig.cache
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\ref\CSharp-Snippets-Practice.dll

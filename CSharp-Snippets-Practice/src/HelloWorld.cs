@@ -1,13 +1,16 @@
-
 using System;
 
-namespace HelloWorld
+namespace CSharp_Snippets_Practice.Demos
 {
-    class Program
+    public class HelloWorldDemo
     {
-        static void Main(string[] args)
+        public static void Run()
         {
+            Console.WriteLine("========================================");
+            Console.WriteLine("          HELLO WORLD DEMO              ");
+            Console.WriteLine("========================================");
             Console.WriteLine("Hello World!");
+            Console.WriteLine();
         }
     }
 }
