@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CSharp-Snippets-Practice")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+182781d8f14db4cef249ad487bfdd00f43c9410f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+83bb36a959ffca945bad517ea9923edfb5b50d62")]
 [assembly: System.Reflection.AssemblyProductAttribute("CSharp-Snippets-Practice")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CSharp-Snippets-Practice")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

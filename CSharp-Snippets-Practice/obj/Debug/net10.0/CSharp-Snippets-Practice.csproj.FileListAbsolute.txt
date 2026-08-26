@@ -13,3 +13,15 @@ C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\re
 C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\CSharp-Snippets-Practice.pdb
 C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\CSharp-Snippets-Practice.genruntimeconfig.cache
 C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\ref\CSharp-Snippets-Practice.dll
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\CSharp-Snippets-Practice.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\bin\Debug\net10.0\CSharp-Snippets-Practice.staticwebassets.endpoints.json
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\scopedcss\bundle\CSharp-Snippets-Practice.styles.css
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\kubar\source\repos\CSharp\CSharp-Snippets-Practice\obj\Debug\net10.0\swae.build.ex.cache
